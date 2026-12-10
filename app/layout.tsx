@@ -24,7 +24,7 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://vanta.example";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://vanta-github-io.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
